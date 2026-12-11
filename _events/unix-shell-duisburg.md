@@ -11,6 +11,8 @@ detail: "Offering 1"
 lesson_key: "unix"
 registration_url: "https://eveeno.com/161657956"   # eveeno link
 setup_ready: true
+permalink: /events/unix-shell/
+prepare_url: "/events/unix-shell/"
 ---
 
 {% include event-shell-setup.html event=page %}

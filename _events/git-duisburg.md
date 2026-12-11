@@ -11,6 +11,8 @@ detail: "Offering 1"
 lesson_key: "git"
 registration_url: "https://eveeno.com/350278128"   # eveeno link
 setup_ready: true
+permalink: /events/git/
+prepare_url: "/events/git/"
 ---
 
 {% include event-git-setup.html event=page %}
