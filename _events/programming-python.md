@@ -2,8 +2,8 @@
 title: "Programming with Python"
 event_dates:
   - "2027-07-22"
-  - "2027-07-28"
-event_time: "9:00 AM – 1:00 PM"
+  - "2027-07-29"
+event_time: "08:30 AM – 12:30 PM"
 event_location: "Campus Duisburg, University Library, Lotharstr. 65, 47057 Duisburg"
 campus: "Duisburg"
 sort_order: 5
