@@ -1,7 +1,7 @@
 ---
 title: "Version Control with Git"
 event_dates:
-  - "2027-06-24"
+  - "2027-07-01"
 event_time: "8:30 AM – 12:30 PM CEST"
 event_location: "Campus Duisburg, University Library, Lotharstr. 65, 47057 Duisburg"
 campus: "Duisburg"
