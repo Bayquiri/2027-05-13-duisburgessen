@@ -1,7 +1,7 @@
 ---
 title: "Version Control with Git"
 event_dates:
-  - "2027-06-30"
+  - "2027-07-07"
 event_time: "9:00 AM – 1:00 PM CEST"
 event_location: "Campus Essen, University Library, Universitätsstr. 9–11, 45141 Essen"
 campus: "Essen"
